@@ -9,7 +9,7 @@ For this technical assignment, I decided to build a Zotero collection for my fin
 
 I started by importing twelve bibliographic entries using a BibTeX file. I then created five subcollections based on different aspects of my research: shanties and sea songs, production as interpretation, historical performance, historical sources related to “Boston Harbor,” and contemporary musical references. What I find particularly useful about Zotero is that the same item can belong to multiple collections without creating duplicate entries. This allows me to organize literature around different research questions rather than treating each source as belonging to a single category.
 
-![Zotero Collection for Music Research](/assets/images/zotero-pirate.png)
+![Zotero Collection for Music Research](/assets/img/zotero-pirate.png)
 
 *Figure 1. My Zotero collection and its five thematic subcollections.*
 
