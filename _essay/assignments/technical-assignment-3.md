@@ -10,8 +10,7 @@ During our final class meeting, the last group introduced us to Scaniverse, a mo
 I started by slowly moving around the sculpture, capturing it from different angles and heights to collect as much visual information as possible. After the initial 3D model was generated, I used the editing tools in Scaniverse to remove unnecessary elements from the surrounding environment, including parts of the table. I then exported a video of the edited 3D model to demonstrate the result.
 
 <video width="100%" controls playsinline preload="metadata">
-  <source src="/assets/videos/golden-bird.MP4" type="video/mp4">
-  Your browser does not support the video tag.
+  <source src="/videos/golden-bird.MP4" type="video/mp4">
 </video>
 
 *Figure 1. A video of the 3D model of a golden bird sculpture, captured and edited using Scaniverse.*
